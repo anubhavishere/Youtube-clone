@@ -1,0 +1,61 @@
+
+            p{
+            font-family: Roboto, Arial;
+            margin-top: 0;
+            margin-bottom: 0;
+            }
+            
+            .thumbnail{
+                width:100%;
+            }
+            .video-preview{
+                cursor: pointer;
+            }
+            .video-preview-grid{
+                display:grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                column-gap: 20px;
+                row-gap: 40px;
+
+            }
+            .info-part{
+                display: grid;
+                grid-template-columns:50px 1fr
+            }
+            .channel-pic{
+                width: 45px;
+                border-radius: 50px;
+                margin-top: 0;
+                
+            }
+            .video-title{
+                margin-top:0;
+                font-weight: bold;
+                line-height: 20px;
+            }
+            .author{
+                margin-top:10px;
+            }
+            .thumbnail-part{
+                position: relative;
+            }
+            .video-duration{
+                background-color: black;
+                color : white;
+                position: absolute;
+                bottom: 10px;
+                right: 2px;
+                font-size: 12px;
+                font-weight: bold;
+                font-family: ariel;
+                padding: 4px;
+                border-radius: 2px;
+            }
+       body{
+        margin:0;
+        padding-top:80px; 
+        padding-left: 97px;
+        padding-right: 20px;
+        background-color: rgb(251, 247, 247);
+       }
+       
